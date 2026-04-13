@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>body{padding:22px;background:var(--paper);font-family:var(--font-sans);}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.col{}
+.hd{font-family:var(--font-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px;}
+.hd.y{color:var(--success);}
+.hd.n{color:var(--danger);}
+.ex{border-left:2px solid var(--border-hairline);padding:4px 0 4px 12px;font-size:13px;color:var(--fg-1);line-height:1.55;margin-bottom:10px;}
+.col.y .ex{border-color:var(--success);}
+.col.n .ex{border-color:var(--danger);color:var(--fg-2);}
+</style></head><body>
+<div class="grid">
+  <div class="col y">
+    <div class="hd y">✓ On-brand</div>
+    <div class="ex">"We design and build reliable software for teams that value engineering excellence."</div>
+    <div class="ex">"From architecture to deployment, we focus on performance and long-term maintainability."</div>
+    <div class="ex">"Reduced p95 latency by 57%."</div>
+  </div>
+  <div class="col n">
+    <div class="hd n">✗ Off-brand</div>
+    <div class="ex">"We craft delightful digital experiences that wow your users 🚀"</div>
+    <div class="ex">"Our rockstar team ships world-class code at lightning speed!"</div>
+    <div class="ex">"Massive performance improvements across the board."</div>
+  </div>
+</div>
+</body></html>

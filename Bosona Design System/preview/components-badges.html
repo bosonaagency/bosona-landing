@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>body{padding:24px;background:var(--paper);font-family:var(--font-sans);}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;align-items:center;}
+.label{font-family:var(--font-mono);font-size:10px;color:var(--fg-3);text-transform:uppercase;letter-spacing:.1em;width:88px;}
+.tag{font-family:var(--font-mono);font-size:11px;padding:4px 10px;border-radius:var(--r-pill);letter-spacing:.04em;border:1px solid transparent;}
+.tag.n{background:var(--ink-100);color:var(--ink-700);}
+.tag.o{background:transparent;color:var(--ink-700);border-color:var(--ink-300);}
+.tag.a{background:var(--accent-soft);color:var(--accent-ink);}
+.tag.s{background:var(--success-soft);color:var(--success);}
+.tag.w{background:var(--warn-soft);color:var(--warn);}
+.tag.d{background:var(--danger-soft);color:var(--danger);}
+.dot{display:inline-block;width:6px;height:6px;border-radius:99px;margin-right:6px;vertical-align:middle;}
+</style></head><body>
+<div class="row"><div class="label">Tech tags</div><span class="tag n">React</span><span class="tag n">TypeScript</span><span class="tag n">Postgres</span><span class="tag o">AWS</span><span class="tag o">CI/CD</span></div>
+<div class="row"><div class="label">Status</div><span class="tag s"><span class="dot" style="background:var(--success);"></span>Live</span><span class="tag w"><span class="dot" style="background:var(--warn);"></span>Staging</span><span class="tag d"><span class="dot" style="background:var(--danger);"></span>Failed</span><span class="tag a">In review</span></div>
+</body></html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>body{padding:20px;background:var(--paper);font-family:var(--font-sans);}
+.card{background:var(--white);border:1px solid var(--border-hairline);border-radius:var(--r-md);overflow:hidden;display:grid;grid-template-columns:200px 1fr;}
+.vis{background:linear-gradient(180deg,var(--ink-050),var(--ink-100));border-right:1px solid var(--border-hairline);position:relative;}
+.vis::before,.vis::after{content:"";position:absolute;background:var(--ink-300);}
+.vis::before{left:14%;right:14%;top:44%;height:1px;}
+.vis::after{left:50%;top:20%;bottom:20%;width:1px;}
+.body{padding:22px 24px;}
+.eb{font-family:var(--font-mono);font-size:11px;color:var(--fg-3);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px;}
+h4{margin:0 0 6px;font-size:20px;font-weight:600;}
+p{margin:0 0 14px;font-size:13px;color:var(--fg-2);line-height:1.55;}
+.tags{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap;}
+.tag{font-family:var(--font-mono);font-size:10px;padding:3px 8px;border-radius:var(--r-pill);background:var(--ink-100);color:var(--ink-700);letter-spacing:.04em;}
+.metric{display:flex;align-items:baseline;gap:10px;border-top:1px solid var(--border-hairline);padding-top:12px;}
+.big{font-family:var(--font-sans);font-size:24px;font-weight:600;letter-spacing:-.02em;color:var(--ink-900);}
+.met-lbl{font-family:var(--font-mono);font-size:11px;color:var(--fg-3);text-transform:uppercase;letter-spacing:.08em;}
+</style></head><body>
+<div class="card">
+  <div class="vis"></div>
+  <div class="body">
+    <div class="eb">FinFlow AI · Case Study</div>
+    <h4>Real-time fraud detection at scale</h4>
+    <p>We built a streaming ML pipeline that reduced fraud-review time from 2 hours to under 90 seconds.</p>
+    <div class="tags"><span class="tag">Python</span><span class="tag">Kafka</span><span class="tag">ML</span><span class="tag">AWS</span></div>
+    <div class="metric"><div class="big">−98%</div><div class="met-lbl">mean time to detection</div></div>
+  </div>
+</div>
+</body></html>

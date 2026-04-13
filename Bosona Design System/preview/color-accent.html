@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { padding: 20px; background: var(--paper); }
+  .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .sw { border-radius: var(--r-md); border: 1px solid var(--border-hairline); overflow: hidden; background: var(--white); }
+  .chip { height: 88px; position: relative; }
+  .tag { position: absolute; top: 10px; left: 12px; font-family: var(--font-mono); font-size: 11px; color: #fff; letter-spacing: .04em; }
+  .meta { padding: 10px 12px; font-family: var(--font-mono); font-size: 11px; color: var(--fg-2); }
+  .meta b { display: block; color: var(--fg-1); font-weight: 500; text-transform: uppercase; letter-spacing: .08em; font-size: 10px; margin-bottom: 2px; }
+  .note { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); margin-top: 12px; letter-spacing: .04em; }
+</style></head>
+<body>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:#1E4DD8;"><span class="tag">Default</span></div><div class="meta"><b>accent</b>#1E4DD8 · Bosona Blue</div></div>
+    <div class="sw"><div class="chip" style="background:#0F2E8A;"><span class="tag">Pressed</span></div><div class="meta"><b>accent-ink</b>#0F2E8A</div></div>
+    <div class="sw"><div class="chip" style="background:#E7ECFB;"><span class="tag" style="color:#0F2E8A;">Soft</span></div><div class="meta"><b>accent-soft</b>#E7ECFB</div></div>
+  </div>
+  <div class="note">Singular action color. Never paired with any other hue. Not used in large fills.</div>
+</body></html>

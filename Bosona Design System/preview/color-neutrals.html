@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { padding: 20px; background: var(--paper); }
+  .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+  .sw {
+    border-radius: var(--r-md);
+    border: 1px solid var(--border-hairline);
+    overflow: hidden;
+    background: var(--white);
+  }
+  .chip { height: 64px; }
+  .meta { padding: 8px 10px; font-family: var(--font-mono); font-size: 11px; line-height: 1.4; color: var(--fg-2); }
+  .meta b { display: block; color: var(--fg-1); font-weight: 500; text-transform: uppercase; letter-spacing: .08em; font-size: 10px; }
+</style></head>
+<body>
+  <div class="grid">
+    <div class="sw"><div class="chip" style="background:#0B0D10;"></div><div class="meta"><b>ink-900</b>#0B0D10</div></div>
+    <div class="sw"><div class="chip" style="background:#2A2F36;"></div><div class="meta"><b>ink-700</b>#2A2F36</div></div>
+    <div class="sw"><div class="chip" style="background:#5C636D;"></div><div class="meta"><b>ink-500</b>#5C636D</div></div>
+    <div class="sw"><div class="chip" style="background:#B8BEC6;"></div><div class="meta"><b>ink-300</b>#B8BEC6</div></div>
+    <div class="sw"><div class="chip" style="background:#ECEEF1;"></div><div class="meta"><b>ink-100</b>#ECEEF1</div></div>
+    <div class="sw"><div class="chip" style="background:#FAFAF8;"></div><div class="meta"><b>paper</b>#FAFAF8</div></div>
+  </div>
+</body></html>

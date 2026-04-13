@@ -1,0 +1,15 @@
+# *
+User-agent: *
+Allow: /
+
+# *
+User-agent: *
+Disallow: /api/
+Disallow: /thank-you
+
+# Host
+Host: https://bosona.agency
+
+# Sitemaps
+Sitemap: https://bosona.agency/sitemap.xml
+Sitemap: https://bosona.agency/sitemap-images.xml

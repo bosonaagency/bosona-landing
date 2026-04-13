@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>body{padding:22px;background:var(--paper);font-family:var(--font-sans);}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;}
+.field label{display:block;font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;color:var(--fg-3);text-transform:uppercase;margin-bottom:6px;}
+.inp{width:100%;padding:10px 12px;background:var(--white);border:1px solid var(--ink-300);border-radius:var(--r-sm);font-family:var(--font-sans);font-size:14px;color:var(--ink-900);line-height:1.4;}
+.inp::placeholder{color:var(--fg-4);}
+.inp.focus{outline:2px solid var(--ink-900);outline-offset:2px;border-color:var(--ink-900);}
+.inp.error{border-color:var(--danger);}
+.err{font-family:var(--font-mono);font-size:11px;color:var(--danger);margin-top:4px;}
+.help{font-family:var(--font-mono);font-size:11px;color:var(--fg-3);margin-top:4px;}
+</style></head><body>
+<div class="grid">
+  <div class="field"><label>Name</label><input class="inp" value="Daniel Osmani"></div>
+  <div class="field"><label>Email · focused</label><input class="inp focus" value="daniel@bosona.co"></div>
+  <div class="field"><label>Company</label><input class="inp" placeholder="Acme Inc."></div>
+  <div class="field"><label>Budget · error</label><input class="inp error" value=""><div class="err">Required field</div></div>
+</div>
+</body></html>

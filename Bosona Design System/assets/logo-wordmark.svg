@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" fill="none">
+  
+  <g transform="translate(0,4)">
+    <rect x="0" y="0" width="22" height="4" rx="1" fill="#0B0D10"></rect>
+    <rect x="0" y="0" width="4" height="32" rx="1" fill="#0B0D10"></rect>
+    <rect x="0" y="14" width="20" height="4" rx="1" fill="#0B0D10"></rect>
+    <rect x="0" y="28" width="22" height="4" rx="1" fill="#0B0D10"></rect>
+    <rect x="18" y="4" width="4" height="10" rx="1" fill="#0B0D10"></rect>
+    <rect x="18" y="18" width="4" height="10" rx="1" fill="#0B0D10"></rect>
+  </g>
+  
+  <text x="34" y="27" font-family="&#39;Inter Tight&#39;, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.02em" fill="#0B0D10">Bosona</text>
+</svg>

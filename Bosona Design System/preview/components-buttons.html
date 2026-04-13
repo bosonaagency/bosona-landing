@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css">
+<style>body{padding:24px;background:var(--paper);font-family:var(--font-sans);}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:18px;}
+.btn{font-family:var(--font-sans);font-size:14px;font-weight:500;line-height:1;padding:12px 18px;border-radius:var(--r-md);border:1px solid transparent;cursor:pointer;transition:all var(--dur-micro) var(--ease-out);display:inline-flex;align-items:center;gap:8px;}
+.btn.primary{background:var(--ink-900);color:var(--paper);}
+.btn.primary:hover{background:var(--ink-800);}
+.btn.primary.pressed{background:var(--ink-700);}
+.btn.secondary{background:transparent;color:var(--ink-900);border-color:var(--ink-300);}
+.btn.secondary:hover{background:var(--ink-050);border-color:var(--ink-400);}
+.btn.ghost{background:transparent;color:var(--ink-700);}
+.btn.ghost:hover{color:var(--ink-900);background:var(--ink-050);}
+.btn.accent{background:var(--accent);color:#fff;}
+.btn.accent:hover{background:var(--accent-ink);}
+.btn.disabled{opacity:.4;cursor:not-allowed;}
+.btn.sm{padding:8px 12px;font-size:13px;}
+.label{font-family:var(--font-mono);font-size:10px;color:var(--fg-3);text-transform:uppercase;letter-spacing:.1em;width:88px;}
+</style></head><body>
+<div class="row"><div class="label">Primary</div><button class="btn primary">Work With Us</button><button class="btn primary pressed">Pressed</button><button class="btn primary disabled">Disabled</button></div>
+<div class="row"><div class="label">Secondary</div><button class="btn secondary">View Projects</button><button class="btn secondary">Contact Us</button></div>
+<div class="row"><div class="label">Ghost</div><button class="btn ghost">Cancel</button><button class="btn ghost">Learn more</button></div>
+<div class="row"><div class="label">Accent</div><button class="btn accent">Get in touch</button><div style="font-family:var(--font-mono);font-size:11px;color:var(--fg-3);">Use sparingly · singular action</div></div>
+</body></html>

@@ -1,0 +1,385 @@
+/* =========================================================================
+   Bosona Design System — tokens
+   Engineering-first, minimal, enterprise-grade.
+   ========================================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* ---------------------------------------------------------------------
+     COLOR — Engineering ink palette
+     --------------------------------------------------------------------- */
+
+  /* Ink / neutral ramp */
+  --ink-900: #0B0D10;   /* primary text, logo */
+  --ink-800: #17191D;
+  --ink-700: #2A2F36;   /* secondary text */
+  --ink-600: #424852;
+  --ink-500: #5C636D;   /* tertiary text, captions */
+  --ink-400: #8A919B;
+  --ink-300: #B8BEC6;   /* visible borders, inputs */
+  --ink-200: #D6DAE0;
+  --ink-100: #ECEEF1;   /* hairlines, card tint */
+  --ink-050: #F4F5F7;   /* subtle row hover */
+
+  /* Page surfaces */
+  --paper:   #FAFAF8;   /* page background (warm off-white) */
+  --white:   #FFFFFF;   /* raised card */
+
+  /* Accent — Bosona Blue (singular action color) */
+  --accent:      #1E4DD8;
+  --accent-ink:  #0F2E8A;  /* pressed / active */
+  --accent-soft: #E7ECFB;  /* selected row, focus halo fill */
+
+  /* Semantic (product UI only — not marketing) */
+  --success: #1F7A3A;
+  --success-soft: #E6F3EA;
+  --warn:    #B5740E;
+  --warn-soft: #FAEFD9;
+  --danger:  #B42318;
+  --danger-soft: #FCECEA;
+
+  /* Foreground / background semantic aliases */
+  --fg-1: var(--ink-900);   /* primary */
+  --fg-2: var(--ink-700);   /* secondary */
+  --fg-3: var(--ink-500);   /* tertiary, captions, eyebrows */
+  --fg-4: var(--ink-400);   /* placeholder */
+  --bg-page:  var(--paper);
+  --bg-card:  var(--white);
+  --bg-hover: var(--ink-050);
+
+  --border-hairline: var(--ink-100);
+  --border-strong:   var(--ink-300);
+  --border-emphasis: var(--ink-900);
+
+  /* ---------------------------------------------------------------------
+     TYPOGRAPHY
+     --------------------------------------------------------------------- */
+
+  --font-sans: 'Inter Tight', ui-sans-serif, system-ui, -apple-system,
+               'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo,
+               Consolas, 'Liberation Mono', monospace;
+
+  /* Modular scale, 1.25 ratio, 16px base */
+  --fs-11: 11px;
+  --fs-12: 12px;
+  --fs-13: 13px;
+  --fs-14: 14px;
+  --fs-16: 16px;   /* body */
+  --fs-18: 18px;
+  --fs-20: 20px;
+  --fs-24: 24px;
+  --fs-28: 28px;
+  --fs-32: 32px;
+  --fs-40: 40px;
+  --fs-48: 48px;
+  --fs-56: 56px;
+  --fs-64: 64px;   /* display */
+
+  --lh-tight:  1.05;
+  --lh-snug:   1.2;
+  --lh-normal: 1.5;
+  --lh-body:   1.6;
+  --lh-loose:  1.75;
+
+  --tracking-tight:  -0.02em;
+  --tracking-snug:   -0.01em;
+  --tracking-normal:  0;
+  --tracking-wide:    0.08em;
+  --tracking-label:   0.12em;  /* UPPERCASE eyebrows */
+
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+
+  /* ---------------------------------------------------------------------
+     SPACING — 8px base grid (4px half-step for hairline work)
+     --------------------------------------------------------------------- */
+
+  --s-0:   0;
+  --s-1:   4px;
+  --s-2:   8px;
+  --s-3:   12px;
+  --s-4:   16px;
+  --s-5:   24px;
+  --s-6:   32px;
+  --s-7:   48px;
+  --s-8:   64px;
+  --s-9:   96px;
+  --s-10:  128px;
+
+  /* Layout */
+  --content-max: 1200px;
+  --content-pad-desktop: 80px;
+  --content-pad-tablet:  48px;
+  --content-pad-mobile:  24px;
+  --section-y: 96px;
+
+  /* ---------------------------------------------------------------------
+     RADII
+     --------------------------------------------------------------------- */
+
+  --r-none: 0;
+  --r-sm:   4px;
+  --r-md:   6px;   /* default buttons / cards */
+  --r-lg:   10px;
+  --r-xl:   14px;  /* reserved — rarely used */
+  --r-pill: 999px;
+
+  /* ---------------------------------------------------------------------
+     SHADOWS — three tiers only
+     --------------------------------------------------------------------- */
+
+  --shadow-none: none;
+  --shadow-whisper: 0 1px 2px rgba(11,13,16,.04), 0 1px 1px rgba(11,13,16,.03);
+  --shadow-lift:    0 8px 24px -12px rgba(11,13,16,.10),
+                    0 2px 6px -3px rgba(11,13,16,.06);
+
+  /* ---------------------------------------------------------------------
+     MOTION
+     --------------------------------------------------------------------- */
+
+  --ease-out:  cubic-bezier(0.2, 0, 0, 1);
+  --ease-in:   cubic-bezier(0.4, 0, 1, 1);
+  --ease-std:  cubic-bezier(0.2, 0, 0.2, 1);
+
+  --dur-micro:    120ms;
+  --dur-standard: 200ms;
+  --dur-choreo:   320ms;
+
+  /* ---------------------------------------------------------------------
+     ICONS
+     --------------------------------------------------------------------- */
+
+  --icon-sm: 16px;
+  --icon-md: 20px;
+  --icon-lg: 24px;
+  --icon-stroke: 1.5;
+
+  /* ---------------------------------------------------------------------
+     ELEVATION Z-INDEX
+     --------------------------------------------------------------------- */
+
+  --z-nav:     100;
+  --z-dropdown:200;
+  --z-modal:   300;
+  --z-toast:   400;
+}
+
+/* =========================================================================
+   BASE
+   ========================================================================= */
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-16);
+  line-height: var(--lh-body);
+  color: var(--fg-1);
+  background: var(--bg-page);
+  font-feature-settings: 'ss01', 'cv11';  /* Inter Tight stylistic set */
+}
+
+/* =========================================================================
+   SEMANTIC TYPOGRAPHY CLASSES
+   ========================================================================= */
+
+.display-1, h1.display {
+  font-size: var(--fs-64);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-1);
+  margin: 0;
+}
+
+.display-2 {
+  font-size: var(--fs-48);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-snug);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-1);
+  margin: 0;
+}
+
+h1 {
+  font-size: var(--fs-48);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-snug);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-1);
+  margin: 0 0 var(--s-4) 0;
+}
+
+h2 {
+  font-size: var(--fs-32);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-snug);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-1);
+  margin: 0 0 var(--s-4) 0;
+}
+
+h3 {
+  font-size: var(--fs-20);
+  line-height: var(--lh-snug);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-1);
+  margin: 0 0 var(--s-3) 0;
+}
+
+h4 {
+  font-size: var(--fs-16);
+  line-height: var(--lh-normal);
+  font-weight: var(--fw-semibold);
+  color: var(--fg-1);
+  margin: 0 0 var(--s-2) 0;
+}
+
+p {
+  font-size: var(--fs-16);
+  line-height: var(--lh-body);
+  color: var(--fg-2);
+  margin: 0 0 var(--s-4) 0;
+  max-width: 68ch;
+}
+
+small, .caption {
+  font-size: var(--fs-13);
+  line-height: var(--lh-normal);
+  color: var(--fg-3);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--fs-12);
+  font-weight: var(--fw-medium);
+  color: var(--fg-3);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-label);
+  margin: 0 0 var(--s-3) 0;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+code, kbd, pre, samp {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+a {
+  color: var(--fg-1);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--dur-micro) var(--ease-out);
+}
+a:hover { border-bottom-color: currentColor; }
+
+a.accent {
+  color: var(--accent);
+}
+a.accent:hover { color: var(--accent-ink); }
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border-hairline);
+  margin: var(--s-7) 0;
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--ink-900);
+}
+
+/* =========================================================================
+   FOCUS RING — consistent across the system
+   ========================================================================= */
+
+:focus-visible {
+  outline: 2px solid var(--ink-900);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* =========================================================================
+   UTILITY HELPERS (sparingly used)
+   ========================================================================= */
+
+.container {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding-left: var(--content-pad-desktop);
+  padding-right: var(--content-pad-desktop);
+}
+@media (max-width: 900px) {
+  .container {
+    padding-left: var(--content-pad-tablet);
+    padding-right: var(--content-pad-tablet);
+  }
+}
+@media (max-width: 600px) {
+  .container {
+    padding-left: var(--content-pad-mobile);
+    padding-right: var(--content-pad-mobile);
+  }
+}
+
+.section { padding: var(--section-y) 0; }
+.rule    { border-top: 1px solid var(--border-hairline); }
+
+/* =========================================================================
+   MOTION — three approved subtle animations only
+   ========================================================================= */
+
+@keyframes status-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%      { opacity: .55; transform: scale(.85); }
+}
+
+.status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--success);
+  margin-right: 6px;
+  vertical-align: 1px;
+  animation: status-pulse 2.2s var(--ease-std) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .status-dot { animation: none; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Arrow nudge — used on buttons/links containing .nudge-target */
+.nudge-target { transition: transform var(--dur-micro) var(--ease-out); }
+.nudge-host:hover .nudge-target { transform: translateX(3px); }
+
+/* Card arrow lift — used on hoverable cards */
+.lift-target { transition: transform var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out); }
+.lift-host:hover .lift-target { transform: translate(2px, -2px); color: var(--ink-900); }

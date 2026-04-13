@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bosona — Building Scalable Software Systems</title>
+<link rel="stylesheet" href="../../colors_and_type.css">
+<style>
+  html, body {
+    background: var(--paper);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body { margin: 0; padding: 0; }
+
+  /* ── Print layout ──────────────────────────────── */
+  @media print {
+    @page { size: A4 landscape; margin: 0; }
+
+    html, body {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    /* Kill transitions/animations */
+    *, *::before, *::after {
+      transition: none !important;
+      animation: none !important;
+    }
+
+    /* Sticky nav → static bar */
+    nav { position: static !important; border-bottom: 1px solid var(--border-hairline) !important; }
+
+    /* Each .page-section fills one landscape A4 page */
+    .page-section {
+      break-before: page;
+      break-inside: avoid;
+      width: 297mm;
+      min-height: 210mm;
+      max-height: 210mm;
+      overflow: hidden;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .page-section:first-child { break-before: auto; }
+
+    /* Scale down the 1200px content width to fit A4 landscape */
+    .container {
+      max-width: 100% !important;
+      padding-left: 18mm !important;
+      padding-right: 18mm !important;
+    }
+
+    /* Tighten section padding for page fit */
+    section { padding: 12mm 0 !important; }
+
+    /* Remove background on nav for print */
+    nav { background: var(--paper) !important; }
+
+    /* Hide footer nav links + interactive hints */
+    .no-print { display: none !important; }
+  }
+
+  /* ── Screen preview (simulate pages) ─────────── */
+  @media screen {
+    body { background: #ccc; padding: 32px; }
+    .page-section {
+      width: 297mm;
+      min-height: 210mm;
+      background: var(--paper);
+      margin: 0 auto 24px;
+      box-shadow: 0 2px 20px rgba(0,0,0,.12);
+      overflow: hidden;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .container {
+      max-width: 100% !important;
+      padding-left: 18mm !important;
+      padding-right: 18mm !important;
+    }
+    section { padding: 12mm 0 !important; }
+  }
+</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+<div id="root"></div>
+
+<script type="text/babel" src="./primitives.jsx"></script>
+<script type="text/babel" src="./Nav.jsx"></script>
+<script type="text/babel" src="./Hero.jsx"></script>
+<script type="text/babel" src="./TrustStrip.jsx"></script>
+<script type="text/babel" src="./Capabilities.jsx"></script>
+<script type="text/babel" src="./About.jsx"></script>
+<script type="text/babel" src="./SelectedWork.jsx"></script>
+<script type="text/babel" src="./Process.jsx"></script>
+<script type="text/babel" src="./Testimonials.jsx"></script>
+<script type="text/babel" src="./FinalCTA.jsx"></script>
+<script type="text/babel" src="./Footer.jsx"></script>
+
+<script type="text/babel">
+function Page({ children }) {
+  return <div className="page-section">{children}</div>;
+}
+
+function PrintNav() {
+  return (
+    <div style={{
+      height: 56, display: "flex", alignItems: "center",
+      justifyContent: "space-between",
+      padding: "0 18mm",
+      borderBottom: "1px solid var(--border-hairline)",
+      background: "var(--paper)",
+    }}>
+      <img src="../../assets/logo-wordmark.svg" style={{ height: 20 }} alt="Bosona" />
+      <div style={{
+        fontFamily: "var(--font-mono)", fontSize: 11,
+        color: "var(--fg-3)", letterSpacing: ".1em", textTransform: "uppercase",
+      }}>bosona.co · hello@bosona.co</div>
+    </div>
+  );
+}
+
+function PrintApp() {
+  return (
+    <React.Fragment>
+      {/* Page 1 — Hero */}
+      <Page>
+        <PrintNav />
+        <Hero />
+        <TrustStrip />
+      </Page>
+
+      {/* Page 2 — Capabilities */}
+      <Page>
+        <Capabilities />
+      </Page>
+
+      {/* Page 3 — About + Selected Work header */}
+      <Page>
+        <About />
+      </Page>
+
+      {/* Page 4 — Selected Work */}
+      <Page>
+        <SelectedWork />
+      </Page>
+
+      {/* Page 5 — Process + Testimonials */}
+      <Page>
+        <Process />
+        <Testimonials />
+      </Page>
+
+      {/* Page 6 — CTA + Footer */}
+      <Page>
+        <FinalCTA />
+        <Footer />
+      </Page>
+    </React.Fragment>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<PrintApp />);
+
+// Auto-print: wait for Babel transforms + fonts + 500ms buffer
+document.fonts.ready.then(() => {
+  setTimeout(() => window.print(), 500);
+});
+</script>
+</body>
+</html>

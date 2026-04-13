@@ -1,0 +1,12 @@
+export { Nav } from "./Nav";
+export { Hero } from "./Hero";
+export { TrustStrip } from "./TrustStrip";
+export { Capabilities } from "./Capabilities";
+export { About } from "./About";
+export { SelectedWork } from "./SelectedWork";
+export { Process } from "./Process";
+export { Testimonials } from "./Testimonials";
+export { FAQ } from "./FAQ";
+export { FinalCTA } from "./FinalCTA";
+export { Footer } from "./Footer";
+export { ThemeToggle } from "./ThemeToggle";
