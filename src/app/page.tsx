@@ -55,10 +55,10 @@ export default function Home() {
         <Hero />
         <TrustStrip />
         <Capabilities />
-        <About />
-        <SelectedWork />
+        {/* <About /> */}
+        {/* <SelectedWork /> */}
         <Process />
-        <Testimonials />
+        {/* <Testimonials /> */}
         <FAQ />
         <FinalCTA />
       </main>

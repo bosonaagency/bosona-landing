@@ -11,7 +11,7 @@ function Hero() {
     { k: "status", v: <><span className="status-dot"></span>accepting · 2 slots Q3</>, vColor: "var(--ink-900)" },
     { k: "focus",  v: "systems · ai · platform" },
     { k: "stack",  v: "ts · py · go · rust" },
-    { k: "since",  v: "2022 · london" },
+    { k: "since",  v: "2025 · tallinn · estonia" },
     { k: "build",  v: "v1.0.4 · a3f2c19", mono: true },
   ];
   return (

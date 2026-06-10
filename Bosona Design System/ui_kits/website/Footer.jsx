@@ -2,7 +2,7 @@ function Footer() {
   const groups = [
     { h: "Services", l: ["Software Engineering", "UI/UX & Design Systems", "AI & Data", "Platform & DevOps", "Quality Engineering"] },
     { h: "Company", l: ["About", "Work", "Process", "Contact"] },
-    { h: "Contact", l: ["hello@bosona.co", "London · Remote"] },
+    { h: "Contact", l: ["hello@bosona.co", "Tallinn, Estonia · Remote"] },
   ];
   return (
     <footer style={{ borderTop: "1px solid var(--border-hairline)", background: "var(--paper)", padding: "64px 0 40px" }}>

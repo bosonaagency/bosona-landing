@@ -5,7 +5,7 @@ export function Footer() {
   const groups = [
     { heading: "Services", items: ["Software Engineering", "UI/UX & Design Systems", "AI & Data", "Platform & DevOps", "Quality Engineering"] },
     { heading: "Company", items: ["About", "Work", "Process", "Contact"] },
-    { heading: "Contact", items: ["hi@bosona.agency", "London \u00b7 Remote"] },
+    { heading: "Contact", items: ["hi@bosona.agency", "Tallinn, Estonia · Remote"] },
   ];
 
   return (

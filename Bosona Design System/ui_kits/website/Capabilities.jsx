@@ -22,7 +22,7 @@ function Capabilities() {
       n: "04",
       title: "Platform & DevOps Engineering",
       d: "We design cloud-native infrastructure that is reliable, scalable, and production-ready.",
-      focus: ["Cloud infrastructure (AWS/GCP)", "CI/CD automation", "System scalability", "Monitoring & reliability"],
+      focus: ["Cloud infrastructure (AWS/Azure)", "CI/CD automation", "System scalability", "Monitoring & reliability"],
     },
     {
       n: "05",

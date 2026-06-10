@@ -99,10 +99,10 @@ export default function RootLayout({
               email: "hi@bosona.agency",
               description:
                 "Systems-first engineering team. We design and build reliable software, AI systems, and infrastructure.",
-              foundingDate: "2022",
+              foundingDate: "2025",
               address: {
                 "@type": "PostalAddress",
-                addressLocality: "London",
+                addressLocality: "Tallinn",
                 addressCountry: "GB",
               },
               serviceType: [

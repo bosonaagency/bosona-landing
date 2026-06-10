@@ -46,8 +46,8 @@ export function Hero() {
                 { k: "host", v: "bosona.engineering" },
                 { k: "status", v: "accepting \u00b7 2 slots Q3", dot: true },
                 { k: "focus", v: "systems \u00b7 ai \u00b7 platform" },
-                { k: "stack", v: "ts \u00b7 py \u00b7 go \u00b7 rust" },
-                { k: "since", v: "2022 \u00b7 london" },
+                { k: "stack", v: "ts \u00b7 py \u00b7 c# \u00b7 scala" },
+                { k: "since", v: "2025 \u00b7 tallinn \u00b7 estonia" },
                 { k: "build", v: "v1.0.4 \u00b7 a3f2c19" },
               ].map((row) => (
                 <div key={row.k} className="grid grid-cols-[56px_1fr] py-[3px]">

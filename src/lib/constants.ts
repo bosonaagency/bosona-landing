@@ -50,7 +50,7 @@ export const CAPABILITIES = [
     description:
       "We design cloud-native infrastructure that is reliable, scalable, and production-ready.",
     focus: [
-      "Cloud infrastructure (AWS/GCP)",
+      "Cloud infrastructure (AWS/Azure)",
       "CI/CD automation",
       "System scalability",
       "Monitoring & reliability",
@@ -95,7 +95,7 @@ export const CASES = [
     name: "HealthSync",
     description:
       "HIPAA-compliant patient data platform unifying 14 legacy record systems.",
-    tags: ["TypeScript", "Postgres", "GCP", "FHIR"],
+    tags: ["TypeScript", "Postgres", "Azure", "FHIR"],
     metric: "3.2\u00d7",
     metricLabel: "clinician throughput",
   },
@@ -190,6 +190,6 @@ export const FAQ_ITEMS = [
   },
   {
     q: "Where is Bosona based?",
-    a: "London-headquartered, remote-first. We work with teams across time zones, with overlap hours structured around your core working day.",
+    a: "Tallinn-headquartered, remote-first. We work with teams across time zones, with overlap hours structured around your core working day.",
   },
 ] as const;

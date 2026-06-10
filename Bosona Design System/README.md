@@ -78,7 +78,7 @@ Calm, confident, technically literate. Bosona speaks the way a senior staff engi
 - **No superlatives** ("world-class", "cutting-edge", "best-in-class"). Specifics only.
 - **Numbers are specific.** If you cite impact, cite a real metric with units: "40% lower p95 latency," "3.2× pipeline throughput." Never "massive improvement."
 - **Bullets are parallel.** Same part of speech, same tense, same length range.
-- **Capitalization of tech terms:** AWS, GCP, CI/CD, API, LLM, AI, ML, QA, DevOps, UI/UX — all canonical. "JavaScript" not "Javascript." "TypeScript" not "Typescript."
+- **Capitalization of tech terms:** AWS, Azure, CI/CD, API, LLM, AI, ML, QA, DevOps, UI/UX — all canonical. "JavaScript" not "Javascript." "TypeScript" not "Typescript."
 - **Trust strip uses middle dots (·) or bullets (•) as separators.** One convention per surface.
 
 ---

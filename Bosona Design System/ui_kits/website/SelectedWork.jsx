@@ -10,7 +10,7 @@ function SelectedWork() {
     {
       name: "HealthSync",
       d: "HIPAA-compliant patient data platform unifying 14 legacy record systems.",
-      tags: ["TypeScript", "Postgres", "GCP", "FHIR"],
+      tags: ["TypeScript", "Postgres", "Azure", "FHIR"],
       metric: "3.2×",
       metricLabel: "clinician throughput",
     },
